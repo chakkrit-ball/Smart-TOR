@@ -1,0 +1,9 @@
+{
+  "max_resources": {
+    "Project Manager": 2,
+    "Business Analyst": 3,
+    "Developer": 5,
+    "QA/Tester": 3,
+    "System / Infra Engineer": 1
+  }
+}

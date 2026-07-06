@@ -1,0 +1,21 @@
+[project]
+name = "smart-tor-generator"
+version = "0.1.0"
+description = "Smart TOR Generator for VibeCoding Agents Capstone Project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.35.0",
+    "fastmcp>=0.1.0",
+    "pydantic>=2.7.0",
+    "pandas>=2.2.0",
+    "google-genai",
+    "python-dotenv",
+    "python-docx",
+    "gspread>=6.0.0",
+    "openpyxl>=3.1.0"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
